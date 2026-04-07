@@ -1,6 +1,6 @@
 # Linea Block Verifier
 
-> **⚠️ This repository has been archived due to the sunset of the Malda Sequencer.**
+> **⚠️ This repository is no longer maintained by the core team. Community contributions are welcome.**
 
 > **⚠️ This library has not been audited. Use at your own risk.**
 
