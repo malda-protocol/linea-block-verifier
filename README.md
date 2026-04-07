@@ -6,6 +6,12 @@
 
 Cryptographically verify Linea blocks using beacon chain attestations and sequencer signatures.
 
+## Context in Malda Sequencer
+
+This library was created as a direct build dependency of the ZkCoprocessor within the Malda Sequencer. The ZkCoprocessor relies on it to cryptographically verify Linea blocks before processing them further.
+
+While built specifically for Linea's consensus model, the verification logic is implemented in a generic way and can be adapted for use in other projects that need similar block verification capabilities.
+
 ## Overview
 
 This project provides tools to prove that a Linea block hash or header is authentic by verifying the sequencer's ECDSA signature. It's designed for use in zkVM environments where trustless verification is required.
